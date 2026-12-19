@@ -4,7 +4,6 @@ description: "Ein Prototyp verspricht eine Funktion, der Compiler glaubt dir –
 pubDate: 2026-12-16
 series: "C++ Basics"
 tags: ["c++", "learncpp", "basics", "python", "tdd"]
-draft: true
 ---
 
 Teil der Serie „C++ Basics" – ich arbeite mich als Python-Entwickler durch learncpp.com (Kapitel 2.7–2.12: Forward Declarations, mehrere Dateien, Präprozessor, Header). Vorheriger Beitrag: [Undefined Behavior](/blog/cpp-basics-undefined-behavior/).
